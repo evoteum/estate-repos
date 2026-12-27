@@ -237,3 +237,7 @@ repositories:
   - name: rss-to-podcast
     description: Transform an RSS blog into a podcast
     tocgen: true
+
+  - name: skill-site-launch-baseline
+    description: Agent Skill to ensure standard site baseline design
+    tocgen: true
